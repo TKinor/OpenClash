@@ -47,3 +47,12 @@ www.wnacg.site#@#.google-ads
 www.wnacg.site##a[target="_blank"]:has(img[alt])
 www.wnacg.site##.cate-0
 
+! 2026年11月25日 https://www.pagewn.shop
+www.pagewn.shop#@#.google-ads
+www.pagewn.shop##a[target="_blank"]:has(img[alt])
+www.pagewn.shop##.cate-0
+
+! 2026年11月25日 https://www.wncomic.shop
+www.wncomic.shop#@#.google-ads
+www.wncomic.shop##a[target="_blank"]:has(img[alt])
+www.wncomic.shop##.cate-0
