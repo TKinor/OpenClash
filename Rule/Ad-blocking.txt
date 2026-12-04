@@ -56,3 +56,8 @@ www.pagewn.shop##.cate-0
 www.wncomic.shop#@#.google-ads
 www.wncomic.shop##a[target="_blank"]:has(img[alt])
 www.wncomic.shop##.cate-0
+
+! 2026年12月05日 https://www.wncomics.shop
+www.wncomics.shop#@#.google-ads
+www.wncomics.shop##a[target="_blank"]:has(img[alt])
+www.wncomics.shop##.cate-0
