@@ -61,3 +61,8 @@ www.wncomic.shop##.cate-0
 www.wncomics.shop#@#.google-ads
 www.wncomics.shop##a[target="_blank"]:has(img[alt])
 www.wncomics.shop##.cate-0
+
+! 2026年12月10日 https://www.westnote.shop
+www.westnote.shop#@#.google-ads
+www.westnote.shop##a[target="_blank"]:has(img[alt])
+www.westnote.shop##.cate-0
