@@ -66,3 +66,13 @@ www.wncomics.shop##.cate-0
 www.westnote.shop#@#.google-ads
 www.westnote.shop##a[target="_blank"]:has(img[alt])
 www.westnote.shop##.cate-0
+
+! 2026年12月10日 https://www.wnacgfan.shop
+www.wnacgfan.shop#@#.google-ads
+www.wnacgfan.shop##a[target="_blank"]:has(img[alt])
+www.wnacgfan.shop##.cate-0
+
+! 2026年12月10日 https://www.wngallery.shop
+www.wngallery.shop#@#.google-ads
+www.wngallery.shop##a[target="_blank"]:has(img[alt])
+www.wngallery.shop##.cate-0
