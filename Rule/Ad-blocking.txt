@@ -76,3 +76,8 @@ www.wnacgfan.shop##.cate-0
 www.wngallery.shop#@#.google-ads
 www.wngallery.shop##a[target="_blank"]:has(img[alt])
 www.wngallery.shop##.cate-0
+
+! 2026年12月13日 https://www.wnadult.shop
+www.wnadult.shop#@#.google-ads
+www.wnadult.shop##a[target="_blank"]:has(img[alt])
+www.wnadult.shop##.cate-0
