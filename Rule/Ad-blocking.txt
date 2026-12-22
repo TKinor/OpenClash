@@ -81,3 +81,24 @@ www.wngallery.shop##.cate-0
 www.wnadult.shop#@#.google-ads
 www.wnadult.shop##a[target="_blank"]:has(img[alt])
 www.wnadult.shop##.cate-0
+
+! 2026年12月22日 https://www.wnbooks.shop
+www.wnbooks.shop#@#.google-ads
+www.wnbooks.shop##a[target="_blank"]:has(img[alt])
+www.wnbooks.shop##.cate-0
+
+! 2026年12月22日 https://www.wndoujin.shop
+www.wndoujin.shop#@#.google-ads
+www.wndoujin.shop##a[target="_blank"]:has(img[alt])
+www.wndoujin.shop##.cate-0
+
+! 2026年12月22日 https://www.wnacghub.shop
+www.wnacghub.shop#@#.google-ads
+www.wnacghub.shop##a[target="_blank"]:has(img[alt])
+www.wnacghub.shop##.cate-0
+
+! 2026年12月22日 https://www.cool18.com
+www.cool18.com##.section-break
+www.cool18.com##.ad-container
+www.cool18.com##.side-ad
+www.cool18.com##.ad_list_top.body_center
