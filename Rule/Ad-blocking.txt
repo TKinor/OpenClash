@@ -103,3 +103,4 @@ www.cool18.com##.ad-container
 www.cool18.com##.side-ad
 www.cool18.com##.ad_list_top.body_center
 www.cool18.com##.top-banner
+www.cool18.com##.margin-top
